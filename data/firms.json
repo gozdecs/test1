@@ -1,0 +1,44 @@
+{
+  "sectors": [
+    { "id": "ileri-muhendislik", "name": "Ileri Muhendislik Teknolojileri", "icon": "gears" },
+    { "id": "savunma", "name": "Savunma Sanayii Teknolojileri", "icon": "shield" },
+    { "id": "havacilik-uzay", "name": "Havacilik ve Uzay Teknolojileri", "icon": "satellite" },
+    { "id": "denizcilik", "name": "Denizcilik Teknolojileri", "icon": "ship" },
+    { "id": "endustriyel-tasarim", "name": "Endustriyel Tasarim Teknolojileri", "icon": "desktop" },
+    { "id": "saglik", "name": "Saglik Bilimleri Teknolojileri", "icon": "heartbeat" },
+    { "id": "ileri-elektronik", "name": "Ileri Elektronik Teknolojileri", "icon": "chip" },
+    { "id": "enerji", "name": "Enerji Teknolojileri", "icon": "wind" },
+    { "id": "ileri-malzeme", "name": "Ileri Malzeme Teknolojileri", "icon": "flask" },
+    { "id": "diger", "name": "Diger", "icon": "grid" }
+  ],
+  "companies": [
+    {
+      "name": "Ares Mikroelektronik",
+      "sectorId": "ileri-elektronik",
+      "description": "Gomulu sistem ve guvenli haberlesme modulleri gelistirir.",
+      "city": "Ankara",
+      "website": "www.aresornek.com"
+    },
+    {
+      "name": "Nova Savunma",
+      "sectorId": "savunma",
+      "description": "Yuksek dayanikimli sensor entegrasyonu ve saha analiz cozumleri uretir.",
+      "city": "Istanbul",
+      "website": "www.novasavunma.com"
+    },
+    {
+      "name": "Enerbit Teknoloji",
+      "sectorId": "enerji",
+      "description": "Yenilenebilir enerji verimlilik platformlari uzerine AR-GE yapar.",
+      "city": "Izmir",
+      "website": "www.enerbit.com"
+    },
+    {
+      "name": "MediForm Arge",
+      "sectorId": "saglik",
+      "description": "Saglik analitigi ve karar destek yazilimlari gelistirir.",
+      "city": "Eskisehir",
+      "website": "www.mediform.com"
+    }
+  ]
+}
